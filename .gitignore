@@ -1,0 +1,48 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Java build output
+*.class
+*.jar
+
+# Cryptographic secrets and protected files
+**/des_key.txt
+**/secure_message.close
+**/decrypted_message.open
+*.open
+*.close
+
+# Personal biometric data
+**/face_samples/
+**/lbph_face_model.yml
+**/profile.txt
+
+# Authentication logs
+**/authentication.csv
+**/authentication.log
+**/logs/*.csv
+**/logs/*.log
+
+# Local test images
+**/test_images/*
+!**/test_images/.gitkeep
+
+# Archives and large experimental files
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
